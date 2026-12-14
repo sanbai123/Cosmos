@@ -63,3 +63,5 @@ public class Kernel : Sys.Kernel
         Cosmos.Kernel.System.Power.Halt();
     }
 }
+
+this_is_not_valid_csharp
